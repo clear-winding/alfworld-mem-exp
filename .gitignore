@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.env
+.ipynb_checkpoints/
+logs/*
+!logs/.gitkeep
